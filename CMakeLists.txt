@@ -8,13 +8,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include_directories(include)
 
 # Добавляем исполняемый файл
-add_executable(shop_calculator
+add_executable(cyberbez
     src/main.cpp
     src/rpn.cpp
 )
 
 # Устанавливаем свойства для более строгой компиляции
-set_target_properties(shop_calculator PROPERTIES
+set_target_properties(cyberbez PROPERTIES
     CXX_STANDARD_REQUIRED YES
     CXX_EXTENSIONS NO
 )
